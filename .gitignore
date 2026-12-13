@@ -1,0 +1,37 @@
+node_modules/
+.env
+credentials.json
+skywatch.sqlite
+*.log
+__pycache__/
+.DS_Store
+
+# Dev screenshots, crops & browser snapshots
+test_*.png
+test1.png
+final_*.png
+crop_*.jpg
+thumb_*.jpg
+*_b64.jpg
+hero_clean.png
+runaway_clean.png
+background.png
+SkyWatch*Airspace Operations Center*
+
+# Duplicate & one-off dev/verification scripts
+app (1).js
+capture_*.py
+check_*.py
+screenshot_ml_views.py
+make_thumbs.py
+make_content.py
+collect_starter.py
+inspect_db.py
+server.py
+test_edge_screens.py
+test_view_render.py
+verify_ids.py
+test_all_4_features.js
+test_csv_read.js
+test_http_ml.js
+push_to_github.bat
